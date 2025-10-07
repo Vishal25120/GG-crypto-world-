@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GG Crypto World</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fffaf0;
+      color: #222;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg') no-repeat center center/cover;
+      filter: blur(20px) brightness(1.3);
+      transform: scale(1.1);
+      z-index: -5;
+      transition: transform 0.2s ease-out;
+    }
+
+    .crypto-logo {
+      position: fixed;
+      width: 140px;
+      height: 140px;
+      opacity: 0.25;
+      animation: spin 20s linear infinite;
+      z-index: -2;
+      filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.3));
+    }
+
+    .eth {
+        border-radius: 100px;
+        top: 10%; left: 5%; }
+    .bnb {
+        border-radius: 100px;
+        top: 50%; right: 10%; animation-delay: 5s; }
+    .sol { 
+        border-radius: 100px;
+        bottom: 10%; left: 40%; animation-delay: 10s; }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    header {
+        text-decoration: #216fd4;
+      text-align: center;
+      padding: 60px 20px 20px;
+
+      span.{
+        font-size: 60px;
+      }
+    }
+
+    h1 {
+      font-size: 3em;
+      background: linear-gradient(90deg, #f81616, #216fd4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: 800;
+    }
+
+    .gg-photo {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+      margin-bottom: 50px;
+    }
+
+    .gg-photo img {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid gold;
+      box-shadow: 0 0 30px rgba(255, 215, 0, 0.6);
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2em;
+      color: #222;
+      margin-bottom: 20px;
+      border-bottom: 3px solid #ffd700;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    p {
+      font-size: 1.2em;
+      color: #444;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .highlight {
+        text-decoration: solid;
+        color: #2600ff; font-weight: 600; }
+
+    .logo-display {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin: 60px 0;
+    }
+
+    .logo-display img {
+      width: 160px;
+      height: 160px;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .logo-display img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px rgba(255,215,0,0.6);
+    }
+
+    .cta a {
+      background: linear-gradient(90deg, #ffd700, #00c853);
+      padding: 14px 28px;
+      color: #fff;
+      font-size: 1.1em;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .cta a:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px rgba(255,215,0,0.5);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #555;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="background" id="bg"></div>
+  <img src="https://w7.pngwing.com/pngs/268/1013/png-transparent-ethereum-eth-hd-logo.png" class="crypto-logo eth" alt="ETH" />
+  <img src="https://www.liblogo.com/img-logo/bn2812b2a7-bnb-logo-bnb-cryptocurrencies-free-icon-icon-icons-com.png" class="crypto-logo bnb" alt="BNB" />
+  <img src="https://www.pngall.com/wp-content/uploads/10/Solana-Crypto-Logo-PNG-File.png" class="crypto-logo sol" alt="SOL" />
+
+  <header>
+    <h1>GG Crypto World</h1>
+    <span>Made by Vishal WEBIII</span>
+  </header>
+
+  <div class="gg-photo">
+    <img src="https://pbs.twimg.com/profile_images/1946921716510265344/yRz5e-av_400x400.jpg" alt="Gautam Gupta" />
+  </div>
+
+  <section id="about">
+    <h2>About GG</h2>
+    <p><span class="highlight">Gautam Gupta</span>, known as <strong>GG</strong>, is a passionate crypto creator and educator with a community of over <strong>100K members</strong> across YouTube, X, and Telegram. Formerly known as <em>Loot Money</em>, his journey started with curiosity and a vision — to help others understand how to make crypto <span class="highlight">simple, safe, and profitable</span>. 💡</p>
+    <p>From discovering hidden <strong>airdrops</strong> to mastering <strong>money management</strong>, GG continues to inspire the youth with honest insights and practical learning every single day.</p>
+  </section>
+
+  <div class="logo-display">
+    <img src="https://telegramian.com/wp-content/uploads/2022/12/Loot_Money_Officials.jpg" alt="Loot Money Logo">
+    <img src="https://yt3.googleusercontent.com/ytc/AIdro_k9-8mmFXzDVeuU6nmgFTtMKNYbVl5zV06t5VVa3o6Uiw=s160-c-k-c0x00ffffff-no-rj" alt="GG Crypto World Logo">
+    <img src="img/ggr.jpeg" alt="Community Logo">
+  </div>
+
+  <section id="work">
+    <h2>What We Do</h2>
+    <p>At <span class="highlight">GG Crypto World</span>, we simplify the toughest parts of the crypto space 🌍. You’ll learn about:</p>
+    <p>💸 <strong>Airdrops</strong> — Free crypto rewards you can actually claim.<br>
+    📊 <strong>Money Management</strong> — Strategies that protect and grow your assets.<br>
+    🚀 <strong>Market Insights</strong> — Understand coins, trends, and smart investments.</p>
+    <p>GG believes that <span class="highlight">knowledge is the real wealth</span>, and this platform exists to make every learner confident and financially free.</p>
+  </section>
+
+  <section id="join">
+    <h2>Join Us</h2>
+    <p>Be a part of the <span class="highlight">100K+ crypto family</span> — where learning meets earning. Follow GG and step into the world of opportunities 🌟</p>
+    <div class="cta">
+      <a href="https://t.me/cryptogg" target="_blank">Join Telegram 🚀</a>
+      <a href="https://www.youtube.com/@gautam_gg" target="_blank" style="margin-left:15px; background:linear-gradient(90deg,#00c853,#ffd700)">Watch on YouTube 🎥</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 GG Crypto World | Made By Vishal WEBIII  💛 for the crypto community
+  </footer>
+
+  <script>
+    const bg = document.getElementById('bg');
+    document.addEventListener('mousemove', (e) => {
+      const moveX = (e.clientX / window.innerWidth - 0.5) * 15;
+      const moveY = (e.clientY / window.innerHeight - 0.5) * 15;
+      bg.style.transform = `translate(${moveX}px, ${moveY}px) scale(1.1)`;
+    });
+  </script>
+</body>
+</html>
